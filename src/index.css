@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Full height for parent containers */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
+
+/* Body background and layout */
+body {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 50%, #f6d365 100%);
+}
+
+/* Main wrapper for centering content if needed */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+/* Card styling */
+.card {
+  box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+  border-radius: 12px;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Optional: Welcome heading */
+.welcome-heading {
+  font-size: 4rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+  margin-bottom: 2rem;
+}
+
+/* Optional: Enter button */
+.enter-button {
+  background-color: white;
+  color: #6b21a8; /* purple-ish */
+  font-weight: bold;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s;
+}
+.enter-button:hover {
+  background-color: #f59e0b; /* yellow */
+  color: white;
+  transform: translateY(-2px);
+}
